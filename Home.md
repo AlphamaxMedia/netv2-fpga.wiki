@@ -2,7 +2,7 @@ Welcome to the netv2-fpga wiki!
 
 netv2-fpga will be considered the master repository for all things NeTV2-related. There are other repositories for the [PCB](https://github.com/AlphamaxMedia/netv2-mainboard), [plastics](https://github.com/AlphamaxMedia/netv2-case), [production testing software](https://github.com/AlphamaxMedia/netv2-tests) and so forth, but here is where we will put together the summary knowledge across the entire project.
 
-![NeTV2 hardware](ehttps://www.crowdsupply.com/img/f206/netv2-peek-array-bgd_jpg_project-body.jpg)
+![NeTV2 hardware](https://www.crowdsupply.com/img/f206/netv2-peek-array-bgd_jpg_project-body.jpg)
 
 **What is NeTV2?** NeTV2 is a flexible, open-source video processing development platform, based on the Xilinx Artix-series FPGA with a gateware codebase largely written in Python using Litex/Migen. 
 
