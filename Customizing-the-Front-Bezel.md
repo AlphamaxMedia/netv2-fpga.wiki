@@ -2,4 +2,4 @@ The NeTV2 front bezel is a blank slate, made with the specific intention for you
 
 ![](https://github.com/AlphamaxMedia/netv2-case/blob/master/front-bezel.png)
 
-Here is a [STEP file](https://github.com/AlphamaxMedia/netv2-case/blob/master/front-bezel.STEP) STEP file (3D model) and a [PDF](https://github.com/AlphamaxMedia/netv2-case/blob/master/front-bezel.PDF) drawing of the front bezel, so that you may import it into your favorite drawing program to make tooling paths.
+Here is a [STEP file](https://github.com/AlphamaxMedia/netv2-case/blob/master/front-bezel.STEP) STEP file (3D model) and a [PDF](https://github.com/AlphamaxMedia/netv2-case/blob/master/front-bezel.PDF) drawing of the front bezel, so that you may import it into your favorite drawing program and make tooling paths.
