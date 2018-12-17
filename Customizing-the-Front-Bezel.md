@@ -2,7 +2,7 @@ The NeTV2 front bezel is a blank slate, made with the specific intention for you
 
 ![](https://github.com/AlphamaxMedia/netv2-case/blob/master/front-bezel.png)
 
-Here is a [STEP file](https://github.com/AlphamaxMedia/netv2-case/blob/master/front-bezel.STEP) STEP file (3D model) and a [PDF](https://github.com/AlphamaxMedia/netv2-case/blob/master/front-bezel.PDF) drawing of the front bezel, so that you may import it into your favorite drawing program and make tooling paths.
+Here is a [STEP file](https://github.com/AlphamaxMedia/netv2-case/blob/master/front-bezel.STEP) STEP file (3D model) and a [PDF](https://github.com/AlphamaxMedia/netv2-case/blob/master/front-bezel.PDF) drawing of the front bezel, so that you may import it into your favorite drawing program and make tooling paths. If you want to avoid scratching the mirror finish of the bezel, cover the surface with masking tape or some other sacrificial paper that is easily removed.
 
 The front bezel was also designed so that users can also cut it from flat sheet stock. If you can only cut in 2 dimensions (like a laser cutter), start from 1mm-thick stock; you will have a 1mm "lip" around the edge. If you can cut in 3 dimensions (like a CNC), start from 2mm-thick stock, and mill the edge out for a nice flush mount. 
 
