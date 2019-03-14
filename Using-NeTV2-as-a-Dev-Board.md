@@ -4,4 +4,14 @@ The most important caveat for this use case is that the default code and image i
 
 https://github.com/AlphamaxMedia/netv2-fpga/blob/master/netv2mvp.py#L148
 
+You can also try applying a "testing" version of the firmware that's pre-built to support cabled setups:
 
+```
+cd ~/code/netv2-fpga
+git pull
+git checkout chroma-set
+cd testing-images
+./testing-fpga.sh cable
+```
+
+This should automatically detect your board type and upload the correct firmware to expect an HDMI cable instead of the jumper PCB.
