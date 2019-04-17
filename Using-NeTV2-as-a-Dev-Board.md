@@ -5,10 +5,20 @@ There's a lot of ways you can develop for the bare board. You can use it as a st
 
 The best supported method by the NeTV2 mainline is connection via JTAG and UART via a Raspberry Pi 3B+. Here are instructions to help get you started on that.
 
-1. Prepare a boot image for your Raspberry Pi 3B+. Acquire a microSD card with at least 8GB of space, and download the images at:
-http://bunniefoo.com/netv2/production/
+1. Prepare a boot image for your Raspberry Pi 3B+. Acquire a microSD card with at least 8GB of space. You have two options to prepare the image. One is to just take a full disk image and dd it onto the card. The full disk image is at
 
-You can either use the image burning tool at https://github.com/AlphamaxMedia/usb-pyromaniac, or you can attempt to layer in the image manually. 
+ https://bunniefoo.com/netv2/netv2-production-image.img.gz
+
+You can apply this to a microSD card using the following command line:
+
+ zcat netv2-production-image.img.gz | sudo dd of=/dev/sdX bs=1M   # replace sdX with the node of your SD card
+
+As usual, note that if you improperly specify the device node target for the dd, you can nuke your computer's disk, so use with caution. 
+
+The other option is to use the exact production tool used to master disk images. First download the images at:
+https://bunniefoo.com/netv2/production/
+
+Then you can use the image burning tool at https://github.com/AlphamaxMedia/usb-pyromaniac, or you can attempt to layer in the image manually. 
 
 To do so, you'll need to make sure you set up the partition table correctly with fdisk, paying attention to set the disk identifier and partition UUIDs correctly. The Raspberry Pi boot sequence looks for the disk ID/partition ID so if that's not set right, the image will do nothing. Once you've got the partition table set up correctly, you can dd/rsync the images into place (the usb-pyromaniac README contains instructions on how to do this).
 
