@@ -16,7 +16,7 @@ To do so, you'll need to make sure you set up the partition table correctly with
 
 3. Power on the NeTV2. This will also provide power to the Raspberry Pi 3B+. 
 
-4. Connect your Raspberry Pi 3B+ to the network. Once inside, you can follow all the other directions in this wiki on how to update the FPGA and/or connect to the UART.
+4. Connect your Raspberry Pi 3B+ to the network. Once inside, you can follow all the other directions in this wiki on how to update the FPGA and/or connect to the UART. Default password is noted on this wiki page: https://github.com/AlphamaxMedia/netv2-fpga/wiki/Customizing-the-Overlay, and most helpful scripts are found in code/netv2mvp-scripts, with docs at https://github.com/AlphamaxMedia/netv2mvp-scripts
 
 # Important Hardware Differences
 The most important caveat for this use case is that the default code and image inverts some of the HDMI pairs on the "overlay" input for use with the custom jumper to the Raspberry Pi. If you want to use the NeTV2 with a regular HDMI cable, you will need to rebuild the firmware with the appropriate inversions noted in the pin section, see:
