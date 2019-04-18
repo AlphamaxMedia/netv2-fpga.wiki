@@ -19,7 +19,7 @@ json on
 # hit control-c to break out of flterm
 pm2 start netv2-status
 ```
-The command "720p" will configure the system for 720p operation.
+The command "720p" will configure the system for 720p operation; the command "1080i" will configure the system for 1080i operation.
 
 Issuing the command "1080p" will restore 1080p operation.
 
