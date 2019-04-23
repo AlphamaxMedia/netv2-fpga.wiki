@@ -5,7 +5,7 @@ The following command sequence will install an alpha build of Multiresolution su
 ```
 cd ~/code/netv2-fpga
 git pull
-git checkout ycbcr
+git checkout multires
 cd testing-images
 ./testing-fpga.sh
 
