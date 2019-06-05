@@ -33,6 +33,8 @@ Once the NeTV2 is connected to your local network, you can log into it via ssh:
 
 `ssh pi@your.ip.address`
 
+You can find the ip-address of the device using either router DHCP lease list or by attempting to ping `netv2mvp.local` address (requires Zeroconf/Avahi).
+
 The default password is 'netv2mvp'. It's highly recommend you change the default password for security reasons.
 
 # Customizing Magic Mirror
