@@ -5,11 +5,11 @@ You can try to open up the cropping for your particular system by doing the foll
 ```
 ssh pi@netv2mvp.local  # assumes you have bonjour installed, see guides on finding Raspberry Pi IP address otherwise
 
-pm2 stop netv2-status
+pm2 stop netv2-status  # this prevents the netv2-status daemon from "stealing" flterm characters
 cd ~/code/flterm
-./flterm --port /dev/ttyS0 --speed 115200
+./flterm --port /dev/ttyS0 --speed 115200  # this opens a new terminal session to the NeTV2 command line interface
 # now inside flterm
 debug setrect <left> <right> <top> <bottom>  # items in <brackets> should be an integer that is the pixel offset desired
 # hit control-c to break out of flterm
-pm2 start netv2-status
+pm2 start netv2-status  # restarts the status reporting daemon
 ```
