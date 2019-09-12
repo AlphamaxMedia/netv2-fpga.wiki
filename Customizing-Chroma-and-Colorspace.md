@@ -9,6 +9,7 @@ cd testing-images
 ./testing-fpga.sh
 
 cd ~/code/netv2mvp-scripts
+git pull
 ./set_ycrcb.sh
 ```
 
