@@ -1,3 +1,11 @@
+**This is now deprecated in the latest firmware release**
+
+The original purpose of the cropping was to avoid compatibility issues. The latest firmware has found a fix for most of the problems and now the full area should be usable without need for cropping.
+
+The instructions below are retained for legacy users who have not updated.
+***
+
+
 The NeTV2 crops the overlay image by 32 pixels on each side horizontally and 10 pixels vertically. This is done to avoid any problems with compatibility with some TVs that are very fussy about data being modified near the edges of the screen.
 
 You can try to open up the cropping for your particular system by doing the following set of commands:
