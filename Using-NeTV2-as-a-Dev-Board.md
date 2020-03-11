@@ -1,4 +1,6 @@
-While NeTv2 comes pre-mounted and configured for use as a video overlay device, it can also be used stand-alone as an FPGA development board. 
+While NeTV2 comes pre-mounted and configured for use as a video overlay device, it can also be used stand-alone as an FPGA development board. 
+
+**NOTE**: when plugging into a powered PCIe-slot, _do not_ also connect the DC adapter. This will lead to damage of the board, the PC, or both. 
 
 # Development Environment
 There's a lot of ways you can develop for the bare board. You can use it as a stand-alone board, just booting from SPINOR. You can connect to it over ethernet. You can connect to it via JTAG and UART.
