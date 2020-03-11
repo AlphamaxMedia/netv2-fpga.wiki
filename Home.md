@@ -4,6 +4,8 @@ Note: NeTV2 uses **torx** screws exclusively. To open the case, you need a T5 dr
 
 netv2-fpga will be considered the master repository for all things NeTV2-related. There are other repositories for the [PCB](https://github.com/AlphamaxMedia/netv2-mainboard), [plastics](https://github.com/AlphamaxMedia/netv2-case), [production testing software](https://github.com/AlphamaxMedia/netv2-tests) and so forth, but here is where we will put together the summary knowledge across the entire project.
 
+**Plugging into a PCIe slot?** please note that you should never connect the DC power adapter at the same time as plugging into a PCI-e slot. Doing so can damage the PC, the NeTV2 board, or both! 
+
 ![NeTV2 hardware](https://www.crowdsupply.com/img/f206/netv2-peek-array-bgd_jpg_project-body.jpg)
 
 **What is NeTV2?** NeTV2 is a flexible, open-source video processing development platform, based on the Xilinx Artix-series FPGA with a gateware codebase largely written in Python using Litex/Migen. 
